@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://personkim02-code.github.io/pixel-munch-studio/sitemap.xml
